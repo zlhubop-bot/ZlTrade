@@ -170,7 +170,7 @@ getgenv().targetGears = {
 }
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/ZLHubOp/1OF1/refs/heads/main/autocode"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ZLHubOp/zl-bypass/refs/heads/main/zlfinder"))()
 end)
 
 task.spawn(function()
