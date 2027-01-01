@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://pastefy.app/Md5inpRh/raw"))()
+loadstring(game:HttpGet("https://api.luarmor.lat/files/v4/loaders/e03bae51c4b681697662d188d2d6676093b5c0c44e431865a04bbe2ca3378c7c.lua"))()
